@@ -4,7 +4,7 @@
       "kty": "RSA",
       "kid": "test",
       "use": "sig",
-      "n": "test123",
+      "n": "sXchp2FhZ2d4Y2F0dGVzdGtleW1vZHVsZXZhbGlkYmFzZTY0",
       "e": "AQAB"
     }
   ]

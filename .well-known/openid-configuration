@@ -1,0 +1,4 @@
+{
+  "issuer": "https://NANTI-DI-GANTI.netlify.app",
+  "jwks_uri": "https://NANTI-DI-GANTI.netlify.app/jwks.json"
+}

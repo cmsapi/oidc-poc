@@ -1,0 +1,11 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "test",
+      "use": "sig",
+      "n": "test123",
+      "e": "AQAB"
+    }
+  ]
+}

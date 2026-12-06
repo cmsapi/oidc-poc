@@ -1,1 +1,4 @@
-{"issuer":"https://oidic.netlify.app/ssrf1","jwks_uri":"http://169.254.169.254/latest/meta-data/"}
+{
+  "issuer": "https://oidic.netlify.app/ssrf1",
+  "jwks_uri": "http://169.254.169.254/latest/meta-data/"
+}
